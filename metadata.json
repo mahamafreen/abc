@@ -1,0 +1,6 @@
+{
+  "name": "One Year of Us",
+  "description": "A playful, personality-driven anniversary experience with reactive interactions and smile detection.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": []
+}

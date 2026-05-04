@@ -1,0 +1,40 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Space+Grotesk:wght@300;400;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Outfit", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", serif;
+  --font-display: "Space Grotesk", sans-serif;
+  
+  --color-romantic-pink: #fbcfe8;
+  --color-romantic-rose: #f9a8d4;
+  --color-romantic-cream: #fffaf0;
+  --color-romantic-peach: #ffedd5;
+}
+
+@layer base {
+  body {
+    @apply bg-romantic-cream text-slate-800 antialiased overflow-x-hidden;
+    cursor: default;
+  }
+}
+
+@layer utilities {
+  .soft-glow {
+    box-shadow: 0 0 20px rgba(249, 168, 212, 0.3);
+  }
+  
+  .glass {
+    @apply bg-white/40 backdrop-blur-md border border-white/20;
+  }
+}
+
+.floating {
+  animation: floating 3s ease-in-out infinite;
+}
+
+@keyframes floating {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-10px); }
+  100% { transform: translateY(0px); }
+}
